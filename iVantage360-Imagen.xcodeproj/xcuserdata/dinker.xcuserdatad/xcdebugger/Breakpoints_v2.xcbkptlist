@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "7E1341AD-FF06-429D-ADFD-9DD00A6104CA"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "61F02E7C-8B68-48F0-BEFC-1B02C9ED79B2"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "iVantage360-Imagen/Sources/Models/View/ItemDetailViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "19"
+            endingLineNumber = "19"
+            landmarkName = "uploadCapturedImage()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "61F02E7C-8B68-48F0-BEFC-1B02C9ED79B2 - 72d494e912258e2d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "iVantage360_Imagen.ItemDetailViewModel.uploadCapturedImage() -&gt; ()"
+                  moduleName = "iVantage360-Imagen.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dinker/Desktop/iVantage360-Imagen/iVantage360-Imagen/Sources/Models/View/ItemDetailViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+               <Location
+                  uuid = "61F02E7C-8B68-48F0-BEFC-1B02C9ED79B2 - 34fe910bbc7c3c88"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;iVantage360_Imagen.UploadImageResponse, Swift.Error&gt;) -&gt; () in iVantage360_Imagen.ItemDetailViewModel.uploadCapturedImage() -&gt; ()"
+                  moduleName = "iVantage360-Imagen.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/dinker/Desktop/iVantage360-Imagen/iVantage360-Imagen/Sources/Models/View/ItemDetailViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "20"
+                  endingLineNumber = "20">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
